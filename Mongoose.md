@@ -1,4 +1,4 @@
-*** Mongoose
+# Mongoose
 
 Nadat mijn feature klaar was heb ik gekeken naar het opsplitsen van mijn code aan de hand van het MVC model *(zie code structure voor meer info over MVC)* ik heb er toen ook voor gekozen om de connectie met de database aan te passen. Ik gebruik nu de nam package mongoose om te verbinden met mongoDB. Mongoose maakt het gemakkelijker om informatie uit te wisselen met de database. 
 
