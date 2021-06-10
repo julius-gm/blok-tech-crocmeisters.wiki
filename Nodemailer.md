@@ -1,4 +1,5 @@
 ## Nodemailer
+
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/dev/public/images/wiki/Nodemailer.png)
 
 Als feature ben ik voor Nodemailer gegaan. Nodemailer is een Node.js application die er voor zorgt dat je makkelijk emails kan versturen. In eerste instantie wilde ik er voor zorgen dat er een email verstuurt werd naar ons als developers op het moment dat er een match zou plaatsvinden. Dit heb ik later aangepast, nu krijgt de gebruiker een email op het moment dat die zich aanmeld. Wij als developers staan in de cc zodat wij ook weten wanneer er een nieuwe gebruiker is van MMM.
