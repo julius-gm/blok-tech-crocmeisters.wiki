@@ -9,6 +9,8 @@ Ik heb er voor gekozen om met gmail te werken. Dit is een minder veilige optie m
 
 ## Toegang door minder goed beveiligde apps
 In de instellingen van het google account waar de email door verzonden word moet er een setting aangezet worden, anders dan heeft de applicatie geen toegang tot het account en zal de email dus niet verzonden worden.
+
+
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/dev/public/images/wiki/gmail%20settings.png)
 
 ## .env
