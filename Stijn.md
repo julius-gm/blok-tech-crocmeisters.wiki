@@ -11,3 +11,4 @@ Dit betekende wel dat ik weer in een nieuwe omgeving terecht zou komen. Joeri ha
 * GitHub --> issues, pull requests, branches
 * nodemailer
 * profiel editen
+* bijdrag aan project
