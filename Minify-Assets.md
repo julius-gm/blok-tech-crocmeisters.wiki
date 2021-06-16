@@ -1,5 +1,5 @@
 # CSS-Nano
-![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/csssnano.png)
+![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/cssnano.png)
 
 Voor mijn feature heb ik gekeken naar CSS-Nano, dit heb ik gedaan omdat optimizations mij altijd interesseren. Ik heb het gevoel dat veel developers te laat aan optimizations denken waardoor het uiteindelijke product niet te runnen is. Natuurlijk valt dit mee in css bestanden maar toch denk ik dat elke compressie helpt bij snelheid van applicaties. CSS-Nano zorgt ervoor dat je CSS bestanden zo klein mogelijk blijven.
 
