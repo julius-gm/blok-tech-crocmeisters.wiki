@@ -1,4 +1,4 @@
-Het project die wij hadden uitgekozen mee verder te gaan was die van Joeri. Dit hadden we besloten, omdat deze het meest uitgewerkt was en het eindresultaat er daardoor er meer compleet uit zou zien. Ook moesten we werken met MVC en Handlebars.
+Het project dat wij hadden uitgekozen mee verder te gaan was die van Joeri. Dit hadden we besloten, omdat deze het meest uitgewerkt was en het eindresultaat er daardoor er meer compleet uit zou zien. Ook moesten we werken met MVC en Handlebars. 
 
 ## Database relationeel maken
 
