@@ -41,4 +41,8 @@ The Net Ninja. (2020, 26 juni). *Node.js Crash Course Tutorial #11 - Express Ro
 
 *What is the proper way of referencing css and js files with handlebars?* (2017, 30 juli). Stack Overflow. https://stackoverflow.com/questions/45395947/what-is-the-proper-way-of-referencing-css-and-js-files-with-handlebars
 
-Yasmina, W. (2020, 30 november). *A Step By Step Guide To Using Handlebars With Your Node js App*. Medium. https://waelyasmina.medium.com/a-guide-into-using-handlebars-with-your-express-js-application-22b944443b65
+*Yasmina, W. (2020, 30 november).* *A Step By Step Guide To Using Handlebars With Your Node js App*. Medium. https://waelyasmina.medium.com/a-guide-into-using-handlebars-with-your-express-js-application-22b944443b65
+
+*Biscobing, J. (2020, 14 april). relational database.* SearchDataManagement. https://searchdatamanagement.techtarget.com/definition/relational-database
+
+*Wat is een Entity Relationship Diagram? (z.d.).* Lucidchart. Geraadpleegd op 4 juni 2021, van https://www.lucidchart.com/pages/nl/wat-is-een-entity-relationship-diagram
