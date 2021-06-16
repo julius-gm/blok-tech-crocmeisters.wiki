@@ -46,3 +46,11 @@ The Net Ninja. (2020, 26 juni). *Node.js Crash Course Tutorial #11 - Express Ro
 *Biscobing, J. (2020, 14 april). relational database.* SearchDataManagement. https://searchdatamanagement.techtarget.com/definition/relational-database
 
 *Wat is een Entity Relationship Diagram? (z.d.).* Lucidchart. Geraadpleegd op 4 juni 2021, van https://www.lucidchart.com/pages/nl/wat-is-een-entity-relationship-diagram
+
+*Esterling Accime. (2019, 26 februari).* Send email with Nodemailer using gmail account - Nodejs [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=Va9UKGs1bwI
+
+*Reinman, A. (z.d.).* Nodemailer :: Nodemailer. Geraadpleegd op 5 juni 2021, van https://nodemailer.com/about/
+    
+*Template literals (Template strings)* - JavaScript | MDN. (2021, 5 mei). Geraadpleegd op 5 juni 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals
+
+*Traversy Media. (2017, 8 september).* Nodemailer - Send Emails From Your Node.js App [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=nF9g1825mwk
