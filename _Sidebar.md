@@ -16,7 +16,7 @@
 
 ## Git and Code standarts
 * [Git strategies](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/GIt-Strategies)
-*
+* [Code standarts](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/Code-standarts)
 
 ## Sources
 * [Sources](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/Sources)
