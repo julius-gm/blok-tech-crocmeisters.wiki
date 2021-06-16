@@ -4,10 +4,10 @@ Wij hebben voor het project gekozen voor het project van Joeri om verder op te b
 
 ## CSS-NANO
 
-
+Voor mijn feature heb ik gekeken naar CSS-Nano, dit heb ik gedaan omdat optimizations mij altijd interesseren. Ik heb het gevoel dat veel developers te laat aan optimizations denken waardoor het uiteindelijke product niet te runnen is. Natuurlijk valt dit mee in css bestanden maar toch denk ik dat elke compressie helpt bij het behouden van snelheid in applicaties. CSS-Nano zorgt ervoor dat je CSS bestanden zo klein mogelijk blijven.
 
 ## Samenwerken
-Ik vond de samenwerking heel goed gaan,
+Ik vond de samenwerking heel goed gaan, we maakte ook top gebruik van github. 
 
 ## Bijdrage aan project
 Ik had het aan het begin van dit project heel erg druk met andere dingen voor school en buiten school, hierdoor heb ik in die weken wel gewoon mijn stem laten horen maar niet veel gemaakt. Uiteindelijk
