@@ -14,5 +14,9 @@
 * [Werken met API's - **Joeri**](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/API's)
 * [OAUTH Autorization - **Joeri**](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/OAUTH)
 
+## Git and Code standarts
+* 
+*
+
 ## Sources
 * [Sources](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/Sources)
