@@ -15,7 +15,7 @@
 * [OAUTH Autorization - **Joeri**](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/OAUTH)
 
 ## Git and Code standarts
-* 
+* [Git strategies](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/wiki/GIt-Strategies)
 *
 
 ## Sources
