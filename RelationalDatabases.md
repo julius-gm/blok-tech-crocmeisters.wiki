@@ -37,4 +37,4 @@ Voor dit project heb ik de songs en genres een aparte tabel gegeven. Dit heb ik 
 ## Bronnen
 
 * Biscobing, J. (2020, 14 april). relational database. SearchDataManagement. https://searchdatamanagement.techtarget.com/definition/relational-database
-* Wat is een Entity Relationship Diagram? (z.d.). Lucidchart. Geraadpleegd op 11 juni 2021, van https://www.lucidchart.com/pages/nl/wat-is-een-entity-relationship-diagram
+* Wat is een Entity Relationship Diagram? (z.d.). Lucidchart. Geraadpleegd op 4 juni 2021, van https://www.lucidchart.com/pages/nl/wat-is-een-entity-relationship-diagram
