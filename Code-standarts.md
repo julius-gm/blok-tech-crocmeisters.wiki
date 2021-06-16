@@ -26,7 +26,7 @@ Deze coding standards passen wij toe om de code leesbaar en overzichtelijk te ho
 │   ├── models
 │   ├── routes
 │   ├── utils
-│   ├── views
+│   └──  views
 │        └── layouts
 ├── .eslintrc
 ├── .gitignore
