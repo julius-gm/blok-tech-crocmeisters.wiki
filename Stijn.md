@@ -8,10 +8,17 @@ Dit betekende wel dat ik weer in een nieuwe omgeving terecht zou komen. Joeri ha
 
 Als topic heb ik nodemailer gekozen, het duurde even voordat ik hier mee aan de slag kon om de redenen die ik hier boven heb genoemd. Gelukkig was de documentatie van nodemailer duidelijk. Met deze documentatie en wat handige video's was het prima te begrijpen. Los van wat problemen die ik nog tegenkwam, toen had ik nog even hulp gevraagd aan een student assistent en ik was er uit.
 
+## samenwerken
 
-* samenwerken
-* GitHub --> issues, pull requests, branches
-* nodemailer
-* profiel editen
-* bijdrag aan project
+
+
+
+
+
+## GitHub --> issues, pull requests, branches
+
+## bijdrag aan project
+
+
 * templating engine
+* profiel editen
