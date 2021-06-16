@@ -1,6 +1,6 @@
 ## Nieuwe omgeving
 
-Wij hebben voor het project gekozen voor het project van Joeri om verder op te bouwen.
+Wij hebben voor het project gekozen voor het project van Joeri om verder op te bouwen. Dit was voor mij een verandering die eerst groot leek maar toch goed te doen was. Onderandere de templating engine was anders en er werd gebruik gemaakt van een MVC (model-view-controller).
 
 ## CSS-NANO
 
