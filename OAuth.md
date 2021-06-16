@@ -42,3 +42,74 @@ De laatste manier van aanmelden bij Spotify is via de Client Credentials flow en
 Ik heb gekozen voor de eerste authentication flow, de Authorization Code, ik heb gekozen voor deze flow omdat je met deze flow de meeste data kunt opvragen en inzien, ook is het idee dat je voor langere tijd ingelogd bent, dus als mijn gebruiker twee uur lang gebruik wilt maken van de applicatie moet dit kunnen, dit is bij de andere twee manieren niet mogelijk. Client credentials flow viel gelijk al af omdat het niet mogelijk is om gebruikers data op te halen en dit wil nodig is in de applicatie die wij maken. Ik heb dus gekozen voor Authorization code. Hier onder leg ik uit hoe je dan precies je autoriseert via deze flow.
 
 ## authentication bij Spotify met Authorization Code
+
+Om met Authentication Code te kunnen inloggen moet je de app registreren bij Spotify, dit doe je op de volgende website:
+https://developer.spotify.com/dashboard/
+
+Op dit dashboard maak je je app aan waarbij je aangeeft hoe de app heet, en wat de ```callback-url``` is. deze url is waar je naar wordt terug verwezen zodra je bent aangemeld bij Spotify zodat je je acces-token kan ontvangen. Je aangemaakte app, bevat een Client-id, een client-secret en de callback-url. Deze gegevens heb je nodig om met de Spotify-API te kunnen verbinden
+
+Zodra je naar My Music Match gaat wordt er gevraagd om in te loggen, wanneer je dit doet wordt je geredirect naar Spotify, de code die ik hier voor gebruik ziet er als volgt uit:
+
+*model*
+```js
+const SpotifyWebApi = require('spotify-web-api-node')
+
+// Spotify authorization
+const spotifyApi = new SpotifyWebApi({
+  clientId: process.env.CLIENT_ID,
+  clientSecret: process.env.CLIENT_SECRET,
+  redirectUri: process.env.CALLBACK_URL
+})
+
+// scope defines which information the user can ask for
+const scopes = [
+  'ugc-image-upload',
+  'user-read-currently-playing',
+  'streaming',
+  'app-remote-control',
+  'user-read-email',
+  'user-read-private',
+  'playlist-read-collaborative',
+  'playlist-modify-public',
+  'playlist-read-private',
+  'playlist-modify-private',
+  'user-library-read',
+  'user-top-read',
+  'user-read-playback-position',
+  'user-read-recently-played',
+  'user-follow-read',
+  'user-follow-modify'
+]
+
+const authorizeURL = spotifyApi.createAuthorizeURL(scopes, 'checkcheck')
+
+module.exports = {
+  authorizeURL: authorizeURL,
+  spotifyApi: spotifyApi
+}
+```
+* Controller *
+
+```js
+const spotifyApi = spotifyAuth.spotifyApi
+const authorizeURL = spotifyAuth.authorizeURL
+
+const redirectToSpotifyLogin = (req, res) => {
+  res.redirect(authorizeURL)
+}
+```
+
+Wanneer je binnen de Spotify omgeving inlogt wordt je terug verbonden naar de callback url die je hebt ingevoerd in het dashboard. 
+hier verkrijg je je acces-token en je refresh-token die ik opsla op het ```spotifyApi``` object door middel van de volgende code:
+
+```js
+const setAccestokens = (req, res) => {
+  const { code } = req.query
+  spotifyApi.authorizationCodeGrant(code)
+    .then((data) => {
+      spotifyApi.setAccessToken(data.body.access_token)
+      spotifyApi.setRefreshToken(data.body.refresh_token)
+})
+```
+
+Je hebt nu een acces-token waarmee je requests kan maken naar de Spotify-API, de autorisatie is dus geslaagd. vanaf hier kun je requests maken naar de API totdat de token verloopt, dan kun je deze refreshen en verder gaan met je sessie.
