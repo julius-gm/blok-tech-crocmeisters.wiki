@@ -1,6 +1,6 @@
 ## Nieuwe omgeving
 
-Wij hebben voor het project gekozen voor het project van Joeri om verder op te bouwen. Dit was voor mij een verandering die eerst groot leek maar toch goed te doen was. Onderandere de templating engine was anders en er werd gebruik gemaakt van een MVC (model-view-controller). De Templating engine switch van EJS naar Handlebars was zeker goed te doen, het lijkt inprincipe heel erg veel op elkaar maar handlebars is net iets beter maar wel lastiger als het gaat om javascsript in hbs files.
+Wij hebben voor het project gekozen voor het project van Joeri om verder op te bouwen. Dit was voor mij een verandering die eerst groot leek maar toch goed te doen was. Onderandere de templating engine was anders en er werd gebruik gemaakt van een MVC (model-view-controller). De Templating engine switch van EJS naar Handlebars was zeker goed te doen, het lijkt inprincipe heel erg veel op elkaar maar handlebars is net iets beter maar wel lastiger als het gaat om javascsript in hbs files. Het MVC model kregen we al op de eerste dag uitgelegd door Joeri, wat erg fijn is, later heb ik hier zelf nog naar gekeken en snapte het na een uurtje helemaal.
 
 ## CSS-NANO
 
