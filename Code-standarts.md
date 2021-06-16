@@ -14,7 +14,7 @@ De coding standards die wij toepassen in de code van dit project zijn als volgt:
 Deze coding standards passen wij toe om de code leesbaar en overzichtelijk te houden.
 
 # Folder structuur
-
+```
 ├── node_modules
 ├── public
 │   ├── css
@@ -37,3 +37,4 @@ Deze coding standards passen wij toe om de code leesbaar en overzichtelijk te ho
 ├── package.json
 ├── server.js
 └── README.md
+```
