@@ -14,4 +14,4 @@ We hebben bijna elke dag een gesprek gehad via teams om elkaar even op de hoogte
 Ik had het aan het begin van dit project heel erg druk met andere dingen voor school en buiten school, hierdoor heb ik in die weken wel gewoon mijn stem laten horen maar niet veel gemaakt. Het voelde voor mij toen vervelend dat ik niet veel tijd had maar dit was gewoon de realiteit maar heb uiteindelijk zoveel mogelijk inzet getoond. Uiteindelijk ben ik blij met mijn bijdrage: Styling, back end functie en mijn topic.
 
 ## Conclusie
-Ik heb tijdens dit deel van het project erg veel nieuwe dingen geleerd en vond vooral
+Ik heb tijdens dit deel van het project erg veel nieuwe dingen geleerd en vond vooral veel geleerd over samenwerking met betrekking tot code en github. Ik vond dit een erg leuk deel van het project, toch moet ik zeggen dat ik bij nader inzien toch liever een minder af project had gekozen. Dit omdat wij dan toch echt meer zouden begrijpen en zouden kunnen helpen.
