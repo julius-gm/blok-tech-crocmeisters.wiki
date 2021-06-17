@@ -20,6 +20,14 @@ Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/packag
 
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/csssize.png)
 
+## Scripts
+Ik heb uiteindelijk drie scripts gemaakt om het voor mij makkelijker te maken. De eerste maakt als je ``` npm run postcss```
+```
+    "postcss": "npx postcss public/css/style.css > public/css/style_output.css",
+    "css-size-help": "css-size --help",
+    "csssize": "css-size public/css/style.css"
+```
+
 ## Bronnen
 * npm: css-size. (2021, 19 mei). Npm. https://www.npmjs.com/package/css-size Geraadpleegd op 14 juni 2021
 * CSSNANO | CSSNANO. (z.d.). CSS-Nano. Geraadpleegd op 16 juni 2021, van https://cssnano.co/
