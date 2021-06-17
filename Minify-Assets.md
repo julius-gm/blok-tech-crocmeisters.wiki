@@ -26,7 +26,7 @@ Ik heb uiteindelijk drie scripts gemaakt om het voor mij makkelijker te maken. D
     "postcss": "npx postcss public/css/style.css > public/css/style_output.css",
     "css-size-help": "css-size --help",
     "csssize": "css-size public/css/style.css"
-```
+``` 
 
 ## Bronnen
 * npm: css-size. (2021, 19 mei). Npm. https://www.npmjs.com/package/css-size Geraadpleegd op 14 juni 2021
