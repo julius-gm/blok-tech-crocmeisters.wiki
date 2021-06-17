@@ -16,7 +16,7 @@ module.exports = {
 ```
 
 ## CSS-Size
-Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/package/css-size). Met deze package kan ik onder andere tabellen etcetra laten zien in de command line interface. Deze tabel bevat de grootte van het css bestand voor en na compressie.
+Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/package/css-size). Met deze package kan ik onder andere tabellen etcetra laten zien in de command line interface. Deze tabel bevat de grootte van het css bestand voor en na compressie. Het gaat nu om de original vs processed grootte die staat in de eerste kolom (uncompressed). Ik heb uiteindelijk geen Gzip toegevoegd.
 
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/csssize.png)
 
