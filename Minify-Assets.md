@@ -3,6 +3,14 @@
 
 Voor mijn feature heb ik gekeken naar CSS-Nano, dit heb ik gedaan omdat optimizations mij altijd interesseren. Ik heb het gevoel dat veel developers te laat aan optimizations denken waardoor het uiteindelijke product niet te runnen is. Natuurlijk valt dit mee in css bestanden maar toch denk ik dat elke compressie helpt bij het behouden van snelheid in applicaties. CSS-Nano zorgt ervoor dat je CSS bestanden zo klein mogelijk blijven.
 
+``` // cssnano.config.js
+module.exports = {
+  plugins: [
+    require('cssnano')({
+      preset: 'default'
+    })
+  ]
+} ```
 ## CSS-Size
 Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/package/css-size). Met deze package kan ik onder andere tabellen etcetra laten zien in de command line interface. Deze tabel bevat de grootte van het css bestand voor en na compressie.
 
