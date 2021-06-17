@@ -5,7 +5,7 @@ Voor mijn feature heb ik gekeken naar CSS-Nano, dit heb ik gedaan omdat optimiza
 
 ## Configuration
 Mijn postcss configuratie bestand ziet er zo uit, ik heb CSSNANO gebruikt voor minification en heb hierbij gebruik gemaakt van de default preset. Ik heb mij verdiept in de presets/optimizations en ben uiteindelijk toch voor de default gegaan omdat deze mij het veiligst leek en omdat deze al het bruikbare bevatte.
-``` // cssnano config
+```js // cssnano config
 module.exports = {
   plugins: [
     require('cssnano')({
