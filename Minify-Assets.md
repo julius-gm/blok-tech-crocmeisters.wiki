@@ -21,5 +21,5 @@ Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/packag
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/csssize.png)
 
 ## Bronnen
-* npm: css-size. (2021, 19 mei). Npm. https://www.npmjs.com/package/css-size Geraadpleegd op 14 juni 2021, van https://www.npmjs.com/package/css-size
+* npm: css-size. (2021, 19 mei). Npm. https://www.npmjs.com/package/css-size Geraadpleegd op 14 juni 2021
 * CSSNANO | CSSNANO. (z.d.). CSS-Nano. Geraadpleegd op 16 juni 2021, van https://cssnano.co/
