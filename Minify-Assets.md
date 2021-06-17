@@ -21,7 +21,7 @@ Ik heb gebruik gemaakt van de NPM package css-size (https://www.npmjs.com/packag
 ![](https://github.com/Juliusmeeuwisse/blok-tech-crocmeisters/blob/main/public/images/wiki/csssize.png)
 
 ## Scripts
-Ik heb uiteindelijk drie scripts gemaakt om het voor mij makkelijker te maken. De eerste maakt als je ``` npm run postcss```
+Ik heb uiteindelijk drie scripts gemaakt om het voor mij makkelijker te maken. De eerste maakt als je ``` npm run postcss``` doet de output stylesheet wat dus de gecomprimeerde versie is van ```style.css```.
 ```
     "postcss": "npx postcss public/css/style.css > public/css/style_output.css",
     "css-size-help": "css-size --help",
