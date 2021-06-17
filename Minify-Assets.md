@@ -31,3 +31,4 @@ Ik heb uiteindelijk drie scripts gemaakt om het voor mij makkelijker te maken. D
 ## Bronnen
 * npm: css-size. (2021, 19 mei). Npm. https://www.npmjs.com/package/css-size Geraadpleegd op 14 juni 2021
 * CSSNANO | CSSNANO. (z.d.). CSS-Nano. Geraadpleegd op 16 juni 2021, van https://cssnano.co/
+* PostCSS - a tool for transforming CSS with JavaScript. (z.d.). PostCSS. Geraadpleegd op 16 juni 2021, van https://postcss.org/
