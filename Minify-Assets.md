@@ -3,7 +3,8 @@
 
 Voor mijn feature heb ik gekeken naar CSS-Nano, dit heb ik gedaan omdat optimizations mij altijd interesseren. Ik heb het gevoel dat veel developers te laat aan optimizations denken waardoor het uiteindelijke product niet te runnen is. Natuurlijk valt dit mee in css bestanden maar toch denk ik dat elke compressie helpt bij het behouden van snelheid in applicaties. CSS-Nano zorgt ervoor dat je CSS bestanden zo klein mogelijk blijven.
 
-``` // cssnano.config.js
+Mijn postcss configuratie bestand ziet er zo uit, ik heb CSSNANO gebruikt voor minification en heb hierbij gebruik gemaakt van de default preset. Ik heb mij verdiept in de presets/optimizations en ben uiteindelijk toch voor de default gegaan omdat deze mij het veiligst leek en omdat deze al het bruikbare bevatte.
+``` // cssnano config
 module.exports = {
   plugins: [
     require('cssnano')({
